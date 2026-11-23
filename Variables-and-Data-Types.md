@@ -1,3 +1,4 @@
+[Variable_Data_Type](https://github.com/harini281/365_challege_version/blob/Day-02/Variables_Data_Types.py)
 # Day 01 – Let's Explore Python! 🐍
 
 Hello everyone!
